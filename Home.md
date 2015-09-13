@@ -1,4 +1,4 @@
-Welcome to the Unicorn.VisualStudio wiki!
+Welcome to the Unicorn Control Panel for Visual Studio wiki!
 
 1. [Install](Install)
 1. Configuration
