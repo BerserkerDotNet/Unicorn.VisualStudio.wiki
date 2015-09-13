@@ -1,6 +1,6 @@
 Welcome to the Unicorn.VisualStudio wiki!
 
-1. Install
+1. [Install](Install)
 1. Configuration
 1. Usage
 
