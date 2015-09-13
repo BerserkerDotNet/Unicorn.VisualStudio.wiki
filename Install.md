@@ -1,1 +1,1 @@
-Unicorn Control Panel is avaliable as Visual Studio extension. You can install from within Visual Studio or download it from here: 
+Unicorn Control Panel is avaliable as Visual Studio extension. You can install from within Visual Studio or download it from here: https://visualstudiogallery.msdn.microsoft.com/64439022-f470-422a-b663-fbb89aaf6e86
