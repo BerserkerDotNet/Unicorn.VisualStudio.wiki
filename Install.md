@@ -1,0 +1,1 @@
+Unicorn Control Panel is avaliable as Visual Studio extension. You can install from within Visual Studio or download it from here: 
