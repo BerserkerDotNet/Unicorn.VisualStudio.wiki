@@ -1,9 +1,9 @@
 ## Configuring
 
 For control panel to work, you need to provide connection information for Sitecore instance you want to access.
-Unicron Control Panel requires that Unicorn version 2 to be installed on the instance. (https://www.nuget.org/packages/Unicorn/2.0.4)
+Unicorn Control Panel requires that Unicorn version 2 to be installed on the instance. (https://www.nuget.org/packages/Unicorn/2.0.4)
 
-First open the Unicorn Control Panel, with View -> Unicorn Control Panel.
+First open the Unicorn Control Panel in Visual Studio, with View Menu -> Unicorn Control Panel. Then:
 
 1. Click on the "Create New Connection" button to add connection 
 1. Specify connection info such as Name, Url of the server and security token if needed.
