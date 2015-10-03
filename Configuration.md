@@ -1,4 +1,4 @@
-## Configuring
+## Configuration
 
 For control panel to work, you need to provide connection information for Sitecore instance you want to access.
 Unicorn Control Panel requires that Unicorn version 2.0.4 or version 3 (rc2 or later) to be installed on the instance. (https://www.nuget.org/packages/Unicorn)
