@@ -3,11 +3,24 @@
 For control panel to work, you need to provide connection information for Sitecore instance you want to access.
 Unicorn Control Panel requires that Unicorn version 2.0.4 or version 3 (rc2 or later) to be installed on the instance. (https://www.nuget.org/packages/Unicorn)
 
-First open the Unicorn Control Panel in Visual Studio, with View Menu -> Unicorn Control Panel. Then:
+To create new connection follow the steps:
 
+1. Open the Unicorn Control Panel in Visual Studio, "View" -> "Unicorn Control Panel"
 1. Click on the "Create New Connection" button to add connection 
-1. Specify connection info such as Name, Url of the server and [security token](https://github.com/kamsar/Unicorn#automated-deployment) if needed.
-1. _Unicorn 2.x only!_ Click on install and specify a path to sitecore Webroot folder. Installation will copy a Unicorn.Remote.dll and Unicorn.Remote.config.
-If you don't have an access to Webroot folder you can download a package and install it.
-1. _Unicorn 3.x only_ rename the `App_Config/Include/Unicorn/Unicorn.Remote.config.disabled` in your web root to get rid of the `.disabled`.
+1. Specify connection info: Name, Server Url and [Security token/SharedSecret](https://github.com/kamsar/Unicorn#automated-deployment) if needed.
 1. Click "Save"
+
+### Unicorn 2.x
+
+Click on install and specify a path to Sitecore webroot folder. Unicorn.Remote.dll and Unicorn.Remote.config will be copied to your Sitecore instance.
+If you don't have an access to Webroot folder you can download a package and install it.
+
+### Unicorn 3.x
+
+In Unicorn 3+ remote API is disabled by default, to enable it, remove "disabled" extension from  `App_Config/Include/Unicorn/Unicorn.Remote.config.disabled` file.
+
+### Unicron 3.1 
+
+In this version remote API endpoint (/unicornRemote.aspx) was removed, VS control panel can now access Unicorn directly by it standard endpoint (/unicorn.aspx). 
+Please make sure to change it in your settings. (Settings -> EndPoint URL).
+
